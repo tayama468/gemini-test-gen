@@ -1,0 +1,8 @@
+{
+  "targets": [
+    "./src"
+  ],
+  "framework": "vitest",
+  "outputDir": "./tests/",
+  "recursive": true
+}
